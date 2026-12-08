@@ -1,0 +1,1 @@
+For generated files, edit the source inputs, rerun the generator, and inspect the resulting diff.
